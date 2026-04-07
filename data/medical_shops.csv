@@ -1,0 +1,7 @@
+shop_name,location,is_certified,contact_number,owner_name
+MedPlus,Hyderabad,True,9876543210,Ravi Kumar
+Apollo Pharmacy,Serilingampalli,True,9123456789,Anita Sharma
+Local Medical Store,Hyderabad,False,9988776655,Suresh Reddy
+HealthPlus,Serilingampalli,False,9876501234,Meena Iyer
+Wellness Pharmacy,Hyderabad,True,9012345678,Arjun Mehta
+City Medicos,Serilingampalli,True,9345678901,Priya Desai
